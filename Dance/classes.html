@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classes | Rhythm Dance Academy</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="fas fa-music me-2"></i>Rhythm Dance Academy
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="classes.html">Classes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="instructors.html">Instructors</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="register.html">Register</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+
+    <section class="bg-dark text-white py-5">
+      <div class="container text-center">
+        <h1 class="display-4 fw-bold">Our Dance Classes</h1>
+        <p class="lead">Find the perfect class for your skill level and interests</p>
+      </div>
+    </section>
+
+
+    <section class="container my-5">
+      <div class="row mb-4">
+        <div class="col-12">
+          <h2 class="section-title">Available Classes</h2>
+          <p class="text-center">We offer a wide variety of dance styles for all ages and skill levels</p>
+        </div>
+      </div>
+
+
+      <div class="class-detail mb-5" id="ballet">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                 class="img-fluid rounded" alt="Ballet Class">
+          </div>
+          <div class="col-md-6">
+            <h3>Ballet</h3>
+            <p>Discover the elegance and discipline of classical ballet. Our classes focus on technique, posture, and grace.</p>
+            <div class="class-meta">
+              <div>
+                <i class="fas fa-clock text-primary me-2"></i>
+                <span>Duration: 60 minutes</span>
+              </div>
+              <div>
+                <i class="fas fa-user-friends text-primary me-2"></i>
+                <span>All levels</span>
+              </div>
+            </div>
+            <div class="class-meta">
+              <div>
+                <i class="fas fa-calendar text-primary me-2"></i>
+                <span>Mon & Wed: 6:00 PM</span>
+              </div>
+              <div class="price">$45/month</div>
+            </div>
+            <a href="register.html" class="btn btn-primary mt-3">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="class-detail mb-5" id="hiphop">
+        <div class="row align-items-center">
+          <div class="col-md-6 order-md-2">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                 class="img-fluid rounded" alt="Hip Hop Class">
+          </div>
+          <div class="col-md-6 order-md-1">
+            <h3>Hip Hop</h3>
+            <p>Get your groove on with our high-energy hip hop classes. Learn popular moves and develop your own style.</p>
+            <div class="class-meta">
+              <div>
+                <i class="fas fa-clock text-primary me-2"></i>
+                <span>Duration: 75 minutes</span>
+              </div>
+              <div>
+                <i class="fas fa-user-friends text-primary me-2"></i>
+                <span>Beginner to Advanced</span>
+              </div>
+            </div>
+            <div class="class-meta">
+              <div>
+                <i class="fas fa-calendar text-primary me-2"></i>
+                <span>Tue & Thu: 7:30 PM</span>
+              </div>
+              <div class="price">$50/month</div>
+            </div>
+            <a href="register.html" class="btn btn-primary mt-3">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="class-detail mb-5" id="salsa">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1598894598016-ab938c2e1b2f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                 class="img-fluid rounded" alt="Salsa Class">
+          </div>
+          <div class="col-md-6">
+            <h3>Salsa</h3>
+            <p>Feel the Latin rhythm! Our salsa classes will teach you the fundamentals and get you ready for the dance floor.</p>
+            <div class="class-meta">
+              <div>
+                <i class="fas fa-clock text-primary me-2"></i>
+                <span>Duration: 90 minutes</span>
+              </div>
+              <div>
+                <i class="fas fa-user-friends text-primary me-2"></i>
+                <span>All levels</span>
+              </div>
+            </div>
+            <div class="class-meta">
+              <div>
+                <i class="fas fa-calendar text-primary me-2"></i>
+                <span>Fri: 7:00 PM, Sat: 2:00 PM</span>
+              </div>
+              <div class="price">$55/month</div>
+            </div>
+            <a href="register.html" class="btn btn-primary mt-3">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+ 
+      <h3 class="section-title mt-5">More Dance Styles</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="class-card">
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                 alt="Contemporary Dance">
+            <div class="class-info">
+              <h4>Contemporary</h4>
+              <p>Express yourself through fluid movements and emotional storytelling.</p>
+              <div class="class-meta">
+                <span><i class="fas fa-clock me-1"></i> 60 min</span>
+                <span class="price">$48/month</span>
+              </div>
+              <a href="register.html" class="btn btn-outline-primary btn-sm">Enroll</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="class-card">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                 alt="Jazz Dance">
+            <div class="class-info">
+              <h4>Jazz</h4>
+              <p>High-energy classes focusing on technique, style, and performance.</p>
+              <div class="class-meta">
+                <span><i class="fas fa-clock me-1"></i> 75 min</span>
+                <span class="price">$50/month</span>
+              </div>
+              <a href="register.html" class="btn btn-outline-primary btn-sm">Enroll</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="class-card">
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                 alt="Tap Dance">
+            <div class="class-info">
+              <h4>Tap Dance</h4>
+              <p>Create rhythm with your feet in this fun and energetic class.</p>
+              <div class="class-meta">
+                <span><i class="fas fa-clock me-1"></i> 60 min</span>
+                <span class="price">$45/month</span>
+              </div>
+              <a href="register.html" class="btn btn-outline-primary btn-sm">Enroll</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="bg-light py-5">
+      <div class="container">
+        <h2 class="section-title">Class Schedule</h2>
+        <div class="table-responsive">
+          <table class="table table-striped table-hover">
+            <thead class="table-dark">
+              <tr>
+                <th>Class</th>
+                <th>Days</th>
+                <th>Time</th>
+                <th>Instructor</th>
+                <th>Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ballet</td>
+                <td>Monday, Wednesday</td>
+                <td>6:00 PM - 7:00 PM</td>
+                <td>Maria Rodriguez</td>
+                <td>All Levels</td>
+              </tr>
+              <tr>
+                <td>Hip Hop</td>
+                <td>Tuesday, Thursday</td>
+                <td>7:30 PM - 8:45 PM</td>
+                <td>James Wilson</td>
+                <td>Beginner-Advanced</td>
+              </tr>
+              <tr>
+                <td>Salsa</td>
+                <td>Friday, Saturday</td>
+                <td>7:00 PM - 8:30 PM (Fri)<br>2:00 PM - 3:30 PM (Sat)</td>
+                <td>Isabella Martinez</td>
+                <td>All Levels</td>
+              </tr>
+              <tr>
+                <td>Contemporary</td>
+                <td>Monday, Thursday</td>
+                <td>5:00 PM - 6:00 PM</td>
+                <td>David Chen</td>
+                <td>Intermediate-Advanced</td>
+              </tr>
+              <tr>
+                <td>Jazz</td>
+                <td>Wednesday, Friday</td>
+                <td>4:30 PM - 5:45 PM</td>
+                <td>Sarah Johnson</td>
+                <td>All Levels</td>
+              </tr>
+              <tr>
+                <td>Tap Dance</td>
+                <td>Tuesday, Saturday</td>
+                <td>6:00 PM - 7:00 PM (Tue)<br>11:00 AM - 12:00 PM (Sat)</td>
+                <td>Michael Brown</td>
+                <td>Beginner-Intermediate</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h4>Rhythm Dance Academy</h4>
+            <p>Learn, Move & Shine with our expert instructors. Join us today and discover the joy of dance!</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+              <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+              <li><a href="classes.html" class="text-white text-decoration-none">Classes</a></li>
+              <li><a href="instructors.html" class="text-white text-decoration-none">Instructors</a></li>
+              <li><a href="register.html" class="text-white text-decoration-none">Register</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h5>Contact Us</h5>
+            <p><i class="fas fa-map-marker-alt me-2"></i> 123 Dance Street, City, State 12345</p>
+            <p><i class="fas fa-phone me-2"></i> (123) 456-7890</p>
+            <p><i class="fas fa-envelope me-2"></i> info@rhythmdance.com</p>
+          </div>
+        </div>
+        <hr class="bg-light">
+        <p class="text-center mb-0">&copy; 2025 Rhythm Dance Academy | All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <div class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
